@@ -1,0 +1,9 @@
+CONFIG_IDF_TARGET="esp32"
+
+# HTTPS to finnhub.io needs the certificate bundle (enabled by default, kept explicit)
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
+
+# TLS + HTTP client push the app over the default 1MB factory partition
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192

@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Code/ESP32/epaper-stock-ticker/build/CMakeFiles/bootloader
+C:/Code/ESP32/epaper-stock-ticker/build/CMakeFiles/bootloader.rule
+C:/Code/ESP32/epaper-stock-ticker/build/CMakeFiles/bootloader-complete.rule
+C:/Code/ESP32/epaper-stock-ticker/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Code/ESP32/epaper-stock-ticker/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Code/ESP32/epaper-stock-ticker/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Code/ESP32/epaper-stock-ticker/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Code/ESP32/epaper-stock-ticker/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Code/ESP32/epaper-stock-ticker/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Code/ESP32/epaper-stock-ticker/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

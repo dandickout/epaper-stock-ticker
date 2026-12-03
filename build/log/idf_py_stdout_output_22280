@@ -1,0 +1,16 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D C:\Code\ESP32\epaper-stock-ticker\build\bootloader\esp-idf\esptool_py && C:\Users\dandi\.espressif\python_env\idf5.2_py3.11_env\Scripts\python.exe C:/Users/dandi/esp/v5.2.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Code/ESP32/epaper-stock-ticker/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6860 bytes. 0x7a0 bytes (7%) free.
+[2/8] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/epd29b.c.obj
+[3/8] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[4/8] Linking C static library esp-idf\main\libmain.a
+[5/8] Generating ld/sections.ld
+[6/8] Linking CXX executable epaper_stock_ticker.elf
+[7/8] Generating binary image from built executable
+esptool.py v4.7.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated C:/Code/ESP32/epaper-stock-ticker/build/epaper_stock_ticker.bin
+[8/8] cmd.exe /C "cd /D C:\Code\ESP32\epaper-stock-ticker\build\esp-idf\esptool_py && C:\Users\dandi\.espressif\python_env\idf5.2_py3.11_env\Scripts\python.exe C:/Users/dandi/esp/v5.2.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Code/ESP32/epaper-stock-ticker/build/partition_table/partition-table.bin C:/Code/ESP32/epaper-stock-ticker/build/epaper_stock_ticker.bin"
+epaper_stock_ticker.bin binary size 0xfba40 bytes. Smallest app partition is 0x177000 bytes. 0x7b5c0 bytes (33%) free.

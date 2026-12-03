@@ -1,0 +1,71 @@
+menu "Stock Ticker Configuration"
+
+    config STOCK_WIFI_SSID
+        string "WiFi SSID"
+        default ""
+        help
+            Name of the WiFi network to connect to (2.4 GHz).
+
+    config STOCK_WIFI_PASSWORD
+        string "WiFi Password"
+        default ""
+        help
+            Password for the WiFi network.
+
+    config STOCK_SYMBOLS
+        string "Stock symbols (comma-separated, up to 4)"
+        default "AAPL"
+        help
+            The display rotates through these, one candlestick chart each.
+
+    config STOCK_USE_RED
+        bool "Use red for down candles and losses"
+        default y
+        help
+            The three-colour panel must flush its red pigment on every
+            update, which costs ~11s of heavy flashing per screen change
+            and cannot be avoided while any red is on screen.
+
+            Turning this off makes the display black-and-white and
+            switches to differential updates that take about a second
+            with barely any flicker. Down candles stay solid, up candles
+            hollow, so the chart is still readable - it just loses the
+            colour cue.
+
+    config STOCK_EXTENDED_HOURS
+        bool "Include pre-market and after-hours data"
+        default n
+        help
+            Adds extended-session candles to the charts (marked with a
+            band along the plot's bottom edge) and shows the latest
+            PRE/AH price in the header during those sessions. Off by
+            default because Yahoo's extended-hours data sometimes has
+            price anomalies that distort the chart scale.
+
+    config STOCK_ROTATE_SECONDS
+        int "Seconds to show each ticker"
+        range 5 600
+        default 60
+        help
+            How long each ticker's chart stays on screen before rotating
+            to the next one. Pick this to suit the refresh cost: with red
+            enabled a screen change takes ~11s of flashing, so 60s or more
+            keeps the chart readable most of the time. With red disabled a
+            change takes ~1.4s, so 10-15s feels fine.
+
+    config STOCK_REFRESH_MINUTES
+        int "Minutes between data refreshes"
+        range 1 1440
+        default 15
+        help
+            How often to re-fetch quotes and candles from the network.
+            The device stays awake to rotate the display in between.
+
+    config STOCK_ROTATE_180
+        bool "Rotate display 180 degrees"
+        default n
+        help
+            Enable if the display content appears upside down for how
+            you have the panel mounted.
+
+endmenu

@@ -1,0 +1,77 @@
+[1/5] cmd.exe /C "cd /D C:\Code\ESP32\epaper-stock-ticker\build\esp-idf\esptool_py && C:\Users\dandi\.espressif\python_env\idf5.2_py3.11_env\Scripts\python.exe C:/Users/dandi/esp/v5.2.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Code/ESP32/epaper-stock-ticker/build/partition_table/partition-table.bin C:/Code/ESP32/epaper-stock-ticker/build/epaper_stock_ticker.bin"
+epaper_stock_ticker.bin binary size 0xf6880 bytes. Smallest app partition is 0x177000 bytes. 0x80780 bytes (34%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D C:\Code\ESP32\epaper-stock-ticker\build\bootloader\esp-idf\esptool_py && C:\Users\dandi\.espressif\python_env\idf5.2_py3.11_env\Scripts\python.exe C:/Users/dandi/esp/v5.2.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Code/ESP32/epaper-stock-ticker/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6860 bytes. 0x7a0 bytes (7%) free.
+[2/3] cmd.exe /C "cd /D C:\Users\dandi\esp\v5.2.1\esp-idf\components\esptool_py && C:\Users\dandi\.espressif\tools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=C:/Users/dandi/esp/v5.2.1/esp-idf -D SERIAL_TOOL=C:/Users/dandi/.espressif/python_env/idf5.2_py3.11_env/Scripts/python.exe;;C:/Users/dandi/esp/v5.2.1/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/Code/ESP32/epaper-stock-ticker/build -P C:/Users/dandi/esp/v5.2.1/esp-esptool.py --chip esp32 -p COM3 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 epaper_stock_ticker.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.7.0
+Serial port COM3
+Connecting....
+Chip is ESP32-D0WD-V3 (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 00:70:07:a2:1c:ac
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x00106fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 26720 bytes to 16359...
+Writing at 0x00001000... (100 %)
+Wrote 26720 bytes (16359 compressed) at 0x00001000 in 0.9 seconds (effective 242.4 kbit/s)...
+Hash of data verified.
+Compressed 1009792 bytes to 640467...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001d5e4... (5 %)
+Writing at 0x0002682f... (7 %)
+Writing at 0x0002b5a0... (10 %)
+Writing at 0x00030a82... (12 %)
+Writing at 0x00036ccf... (15 %)
+Writing at 0x0003bb7d... (17 %)
+Writing at 0x000428c4... (20 %)
+Writing at 0x0004ee4d... (22 %)
+Writing at 0x00054703... (25 %)
+Writing at 0x0005a352... (27 %)
+Writing at 0x00060258... (30 %)
+Writing at 0x00065d50... (32 %)
+Writing at 0x0006b9c6... (35 %)
+Writing at 0x0007202d... (37 %)
+Writing at 0x00077e03... (40 %)
+Writing at 0x0007dad4... (42 %)
+Writing at 0x000834f6... (45 %)
+Writing at 0x000886fb... (47 %)
+Writing at 0x0008dd11... (50 %)
+Writing at 0x0009301d... (52 %)
+Writing at 0x00098662... (55 %)
+Writing at 0x0009dc4c... (57 %)
+Writing at 0x000a34d6... (60 %)
+Writing at 0x000a94dd... (62 %)
+Writing at 0x000aedec... (65 %)
+Writing at 0x000b4b2a... (67 %)
+Writing at 0x000ba831... (70 %)
+Writing at 0x000c009c... (72 %)
+Writing at 0x000c5bbc... (75 %)
+Writing at 0x000cbcd8... (77 %)
+Writing at 0x000d1ff2... (80 %)
+Writing at 0x000d7992... (82 %)
+Writing at 0x000dd9c8... (85 %)
+Writing at 0x000e8e35... (87 %)
+Writing at 0x000eef7d... (90 %)
+Writing at 0x000f4b22... (92 %)
+Writing at 0x000fa860... (95 %)
+Writing at 0x001008be... (97 %)
+Writing at 0x00105dbf... (100 %)
+Wrote 1009792 bytes (640467 compressed) at 0x00010000 in 15.5 seconds (effective 522.8 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 105...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.1 seconds (effective 309.5 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+idf/components/esptool_py/run_serial_tool.cmake"

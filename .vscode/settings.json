@@ -1,0 +1,9 @@
+{
+  "idf.currentSetup": "C:\\Users\\dandi\\esp\\v5.2.1\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32-bridge.cfg"
+  ],
+  "idf.customExtraVars": {},
+  "idf.portWin": "COM3",
+  "idf.flashType": "UART"
+}
